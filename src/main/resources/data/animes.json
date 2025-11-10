@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "titulo": "Naruto",
+    "genero": "Ação / Aventura",
+    "episodios": 220,
+    "avaliacao": 8.7,
+    "anoLancamento": 2002,
+    "estudio": "Pierrot",
+    "status": "Finalizado",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/13/17405.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Attack on Titan",
+    "genero": "Ação / Drama",
+    "episodios": 87,
+    "avaliacao": 9.1,
+    "anoLancamento": 2013,
+    "estudio": "Wit Studio / MAPPA",
+    "status": "Finalizado",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/10/47347.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "One Piece",
+    "genero": "Aventura",
+    "episodios": 1100,
+    "avaliacao": 9.0,
+    "anoLancamento": 1999,
+    "estudio": "Toei Animation",
+    "status": "Em exibição",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/6/73245.jpg"
+  },
+  {
+    "id": 4,
+    "titulo": "Demon Slayer",
+    "genero": "Ação / Fantasia",
+    "episodios": 55,
+    "avaliacao": 8.8,
+    "anoLancamento": 2019,
+    "estudio": "ufotable",
+    "status": "Em exibição",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/1286/99889.jpg"
+  },
+  {
+    "id": 5,
+    "titulo": "Death Note",
+    "genero": "Suspense / Mistério",
+    "episodios": 37,
+    "avaliacao": 9.0,
+    "anoLancamento": 2006,
+    "estudio": "Madhouse",
+    "status": "Finalizado",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/9/9453.jpg"
+  },
+  {
+    "id": 6,
+    "titulo": "Fullmetal Alchemist: Brotherhood",
+    "genero": "Ação / Aventura",
+    "episodios": 64,
+    "avaliacao": 9.2,
+    "anoLancamento": 2009,
+    "estudio": "Bones",
+    "status": "Finalizado",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/1223/96541.jpg"
+  },
+  {
+    "id": 7,
+    "titulo": "Jujutsu Kaisen",
+    "genero": "Ação / Sobrenatural",
+    "episodios": 47,
+    "avaliacao": 8.9,
+    "anoLancamento": 2020,
+    "estudio": "MAPPA",
+    "status": "Em exibição",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/1171/109222.jpg"
+  },
+  {
+    "id": 8,
+    "titulo": "My Hero Academia",
+    "genero": "Ação / Superpoderes",
+    "episodios": 138,
+    "avaliacao": 8.4,
+    "anoLancamento": 2016,
+    "estudio": "Bones",
+    "status": "Em exibição",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/10/78745.jpg"
+  },
+  {
+    "id": 9,
+    "titulo": "Tokyo Ghoul",
+    "genero": "Terror / Ação",
+    "episodios": 48,
+    "avaliacao": 7.9,
+    "anoLancamento": 2014,
+    "estudio": "Pierrot",
+    "status": "Finalizado",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/5/64449.jpg"
+  },
+  {
+    "id": 10,
+    "titulo": "Sword Art Online",
+    "genero": "Ação / Fantasia",
+    "episodios": 96,
+    "avaliacao": 7.8,
+    "anoLancamento": 2012,
+    "estudio": "A-1 Pictures",
+    "status": "Em pausa",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/11/39717.jpg"
+  },
+  {
+    "id": 11,
+    "titulo": "Bleach",
+    "genero": "Ação / Sobrenatural",
+    "episodios": 379,
+    "avaliacao": 8.6,
+    "anoLancamento": 2004,
+    "estudio": "Pierrot",
+    "status": "Finalizado",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/3/40451.jpg"
+  },
+  {
+    "id": 12,
+    "titulo": "Chainsaw Man",
+    "genero": "Ação / Terror",
+    "episodios": 12,
+    "avaliacao": 8.7,
+    "anoLancamento": 2022,
+    "estudio": "MAPPA",
+    "status": "Confirmada 2ª temporada",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/1806/126216.jpg"
+  },
+  {
+    "id": 13,
+    "titulo": "Hunter x Hunter",
+    "genero": "Aventura / Ação",
+    "episodios": 148,
+    "avaliacao": 9.0,
+    "anoLancamento": 2011,
+    "estudio": "Madhouse",
+    "status": "Pausado",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/1337/99013.jpg"
+  },
+  {
+    "id": 14,
+    "titulo": "Spy x Family",
+    "genero": "Comédia / Ação",
+    "episodios": 37,
+    "avaliacao": 8.6,
+    "anoLancamento": 2022,
+    "estudio": "Wit Studio / CloverWorks",
+    "status": "Em exibição",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/1441/122795.jpg"
+  },
+  {
+    "id": 15,
+    "titulo": "Dragon Ball Z",
+    "genero": "Ação / Artes Marciais",
+    "episodios": 291,
+    "avaliacao": 8.7,
+    "anoLancamento": 1989,
+    "estudio": "Toei Animation",
+    "status": "Finalizado",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/6/20936.jpg"
+  },
+  {
+    "id": 16,
+    "titulo": "Black Clover",
+    "genero": "Ação / Fantasia",
+    "episodios": 170,
+    "avaliacao": 8.2,
+    "anoLancamento": 2017,
+    "estudio": "Pierrot",
+    "status": "Em pausa",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/2/88336.jpg"
+  },
+  {
+    "id": 17,
+    "titulo": "Haikyuu!!",
+    "genero": "Esporte / Drama",
+    "episodios": 85,
+    "avaliacao": 8.9,
+    "anoLancamento": 2014,
+    "estudio": "Production I.G",
+    "status": "Finalizado",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/7/76014.jpg"
+  },
+  {
+    "id": 18,
+    "titulo": "Blue Lock",
+    "genero": "Esporte / Ação",
+    "episodios": 24,
+    "avaliacao": 8.4,
+    "anoLancamento": 2022,
+    "estudio": "8bit",
+    "status": "Em exibição",
+    "imagemUrl": "/imagens/blueLock.jpg"
+  },
+  {
+    "id": 19,
+    "titulo": "Solo Leveling",
+    "genero": "Ação / Fantasia",
+    "episodios": 12,
+    "avaliacao": 8.7,
+    "anoLancamento": 2024,
+    "estudio": "A-1 Pictures",
+    "status": "Confirmada 2ª temporada",
+    "imagemUrl": "/imagens/soloLeviling.jpg"
+  },
+  {
+    "id": 20,
+    "titulo": "Kimetsu no Yaiba",
+    "genero": "Ação / Fantasia",
+    "episodios": 26,
+    "avaliacao": 8.8,
+    "anoLancamento": 2019,
+    "estudio": "ufotable",
+    "status": "Finalizado",
+    "imagemUrl": "https://cdn.myanimelist.net/images/anime/1286/99889.jpg"
+  }
+]
